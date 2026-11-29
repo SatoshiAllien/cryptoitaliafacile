@@ -2,7 +2,7 @@
   "session": "bitcoin-news",
   "title": "Sessione News Bitcoin",
   "account": "https://x.com/TheRiser100x",
-  "exportedAt": "2026-11-29T14:38",
+  "exportedAt": "2026-11-29T14:54",
   "source": "X — TheRiser100x, elonmusk, WhiteHouse, BitcoinMagazine, SECGov, WatcherGuru, CPOfficialtx, unusual_whales, Strategy, Cointelegraph",
   "sources": [
     {
@@ -58,6 +58,25 @@
   ],
   "count": 60,
   "items": [
+    {
+      "id": "2127050508770955695",
+      "title": "RT @SecVetAffairs: Under President Trump, VA has:",
+      "summary": "RT @SecVetAffairs: Under President Trump, VA has:\n \n🏥 Opened 47 new clinics\n🪓 Dramatically cut the backlog of Veterans waiting for benefits…",
+      "date": "29 Nov 2026 14:42",
+      "category": "x",
+      "source": "White House",
+      "sourceHandle": "@WhiteHouse",
+      "priority": 12,
+      "slug": null,
+      "external": true,
+      "url": "https://x.com/WhiteHouse/status/2127050508770955695",
+      "breaking": false,
+      "postCategory": "regulation",
+      "viralScore": 28,
+      "postText": "🇺🇸 WHITE HOUSE · CRYPTO\n🇺🇸 : Under President Trump, VA has: 🏥 Opened 47 new clinics 🪓 Dramatically cut the backlog of Veterans waiting for benefits…\nvia @WhiteHouse\nhttps://x.com/WhiteHouse/status/2127050508770955695\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
+      "viralPostText": "🇺🇸 WHITE HOUSE · CRYPTO\n🇺🇸 : Under President Trump, VA has: 🏥 Opened 47 new clinics 🪓 Dramatically cut the backlog of Veterans waiting for benefits…\nvia @WhiteHouse\nhttps://x.com/WhiteHouse/status/2127050508770955695\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
+      "xImage": "https://satoshiallien.github.io/cryptoitaliafacile/assets/img/x/posts/regulation.jpg"
+    },
     {
       "id": "2127043301081575695",
       "title": "RT @watchbmtv: Bitwise's Matt Hougan on gold and Bitcoin right now:",
@@ -285,25 +304,6 @@
       "postText": "🇺🇸 WHITE HOUSE · CRYPTO\n🇺🇸 Trump family crypto projects since launching: $MELANIA: -99.4% $TRUMP: -88.2% $WLFI: -94.0%\nvia @WatcherGuru\nhttps://x.com/WatcherGuru/status/2126764541006520446\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
       "viralPostText": "🇺🇸 WHITE HOUSE · CRYPTO\n🇺🇸 Trump family crypto projects since launching: $MELANIA: -99.4% $TRUMP: -88.2% $WLFI: -94.0%\nvia @WatcherGuru\nhttps://x.com/WatcherGuru/status/2126764541006520446\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
       "xImage": "https://satoshiallien.github.io/cryptoitaliafacile/assets/img/x/posts/bitcoin.jpg"
-    },
-    {
-      "id": "2126761002100457753",
-      "title": "RT @SecRollins: USDA x NASA ",
-      "summary": "RT @SecRollins: USDA x NASA \n🚜🌾🇺🇸🚀🛰️ https://t.co/hh6KEbWd5T",
-      "date": "28 Nov 2026 19:31",
-      "category": "x",
-      "source": "White House",
-      "sourceHandle": "@WhiteHouse",
-      "priority": 12,
-      "slug": null,
-      "external": true,
-      "url": "https://x.com/WhiteHouse/status/2126761002100457753",
-      "breaking": false,
-      "postCategory": "regulation",
-      "viralScore": 28,
-      "postText": "🇺🇸 WHITE HOUSE · CRYPTO\n: USDA x NASA 🚜🌾🇺🇸🚀🛰️\nvia @WhiteHouse\nhttps://x.com/WhiteHouse/status/2126761002100457753\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
-      "viralPostText": "🇺🇸 WHITE HOUSE · CRYPTO\n: USDA x NASA 🚜🌾🇺🇸🚀🛰️\nvia @WhiteHouse\nhttps://x.com/WhiteHouse/status/2126761002100457753\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
-      "xImage": "https://satoshiallien.github.io/cryptoitaliafacile/assets/img/x/posts/regulation.jpg"
     },
     {
       "id": "2126708096475226514",

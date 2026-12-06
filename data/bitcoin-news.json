@@ -2,7 +2,7 @@
   "session": "bitcoin-news",
   "title": "Sessione News Bitcoin",
   "account": "https://x.com/TheRiser100x",
-  "exportedAt": "2026-12-05T23:31",
+  "exportedAt": "2026-12-06T04:30",
   "source": "X — TheRiser100x, elonmusk, WhiteHouse, BitcoinMagazine, SECGov, WatcherGuru, CPOfficialtx, unusual_whales, Strategy, Cointelegraph",
   "sources": [
     {
@@ -58,6 +58,25 @@
   ],
   "count": 60,
   "items": [
+    {
+      "id": "2129360232878911990",
+      "title": "RT @SBAgov: Manufacturing optimism is at a four-year high because President Trump has:",
+      "summary": "RT @SBAgov: Manufacturing optimism is at a four-year high because President Trump has:\n\nENDED the globalists' policies that hollowed out Ma…",
+      "date": "05 Dec 2026 23:40",
+      "category": "x",
+      "source": "White House",
+      "sourceHandle": "@WhiteHouse",
+      "priority": 12,
+      "slug": null,
+      "external": true,
+      "url": "https://x.com/WhiteHouse/status/2129360232878911990",
+      "breaking": false,
+      "postCategory": "crypto",
+      "viralScore": 22,
+      "postText": "🇺🇸 WHITE HOUSE · CRYPTO\n🇺🇸 : Manufacturing optimism is at a four-year high because President Trump has: ENDED the globalists' policies that hollowed out Ma…\nvia @WhiteHouse\nhttps://x.com/WhiteHouse/status/2129360232878911990\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
+      "viralPostText": "🇺🇸 WHITE HOUSE · CRYPTO\n🇺🇸 : Manufacturing optimism is at a four-year high because President Trump has: ENDED the globalists' policies that hollowed out Ma…\nvia @WhiteHouse\nhttps://x.com/WhiteHouse/status/2129360232878911990\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
+      "xImage": "https://satoshiallien.github.io/cryptoitaliafacile/assets/img/x/posts/bitcoin.jpg"
+    },
     {
       "id": "2129339500618752243",
       "title": "An America First patriot, a trusted leader, and a successful businessman with a record of achievement on the world stag…",
@@ -151,25 +170,6 @@
       "viralScore": 8,
       "postText": "🔥 CRYPTO NEWS\n👀 \nvia @WatcherGuru\nhttps://x.com/WatcherGuru/status/2129329260758483080\n#Crypto #Bitcoin #CryptoNews #BTC #TheRiser100x",
       "viralPostText": "🔥 CRYPTO NEWS\n👀 \nvia @WatcherGuru\nhttps://x.com/WatcherGuru/status/2129329260758483080\n#Crypto #Bitcoin #CryptoNews #BTC #TheRiser100x",
-      "xImage": "https://satoshiallien.github.io/cryptoitaliafacile/assets/img/x/posts/bitcoin.jpg"
-    },
-    {
-      "id": "2129329249714897069",
-      "title": "RT @FirstLadyOffice: First Lady Melania Trump",
-      "summary": "RT @FirstLadyOffice: First Lady Melania Trump\nChildren’s Christmas Celebration\nThe White House \n12.5.26 https://t.co/20jwer2VEq",
-      "date": "05 Dec 2026 21:37",
-      "category": "x",
-      "source": "White House",
-      "sourceHandle": "@WhiteHouse",
-      "priority": 12,
-      "slug": null,
-      "external": true,
-      "url": "https://x.com/WhiteHouse/status/2129329249714897069",
-      "breaking": false,
-      "postCategory": "crypto",
-      "viralScore": 22,
-      "postText": "🇺🇸 WHITE HOUSE · CRYPTO\n🇺🇸 : First Lady Melania Trump Children’s Christmas Celebration The White House 12.5.26\nvia @WhiteHouse\nhttps://x.com/WhiteHouse/status/2129329249714897069\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
-      "viralPostText": "🇺🇸 WHITE HOUSE · CRYPTO\n🇺🇸 : First Lady Melania Trump Children’s Christmas Celebration The White House 12.5.26\nvia @WhiteHouse\nhttps://x.com/WhiteHouse/status/2129329249714897069\n#WhiteHouse #Crypto #Bitcoin #USA #TheRiser100x",
       "xImage": "https://satoshiallien.github.io/cryptoitaliafacile/assets/img/x/posts/bitcoin.jpg"
     },
     {
